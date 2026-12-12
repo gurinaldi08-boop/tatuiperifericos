@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tatuí Periféricos | Loja de Informática</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #1a1a2e;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin-bottom: 5px;
+        }
+        header p {
+            color: #e94560;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .product-card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.2s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-card img {
+            max-width: 100%;
+            height: 200px;
+            object-fit: contain;
+            background-color: #fafafa;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+        .product-title {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #1a1a2e;
+        }
+        .product-price {
+            font-size: 1.4rem;
+            color: #e94560;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .btn-buy {
+            display: inline-block;
+            background-color: #1a1a2e;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background-color 0.2s;
+        }
+        .btn-buy:hover {
+            background-color: #e94560;
+        }
+        footer {
+            background-color: #1a1a2e;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Tatuí Periféricos</h1>
+        <p>A melhor loja de mouses, teclados e headsets de Tatuí e região!</p>
+    </header>
+
+    <div class="container">
+        <div class="products-grid">
+            <!-- Produto 1 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=500&auto=format&fit=crop&q=60" alt="Mouse Gamer">
+                <h3 class="product-title">Mouse Gamer RGB 12000 DPI</h3>
+                <div class="product-price">R$ 149,90</div>
+                <a href="#" class="btn-buy">Comprar</a>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500&auto=format&fit=crop&q=60" alt="Teclado Mecânico">
+                <h3 class="product-title">Teclado Mecânico Switch Blue</h3>
+                <div class="product-price">R$ 299,90</div>
+                <a href="#" class="btn-buy">Comprar</a>
+            </div>
+
+            <!-- Produto 3 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=500&auto=format&fit=crop&q=60" alt="Headset Gamer">
+                <h3 class="product-title">Headset Gamer 7.1 Surround</h3>
+                <div class="product-price">R$ 219,90</div>
+                <a href="#" class="btn-buy">Comprar</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Tatuí Periféricos - Rua Onze de Agosto, Centro, Tatuí-SP</p>
+    </footer>
+
+</body>
+</html>
